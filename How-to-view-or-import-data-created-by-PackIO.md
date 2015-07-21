@@ -1,0 +1,1 @@
+Recorded data files can be viewed and imported in MATLAB with [EphysViewer](https://github.com/apacker83/EphysViewer), which was written by Brendon Watson and modified by Adam Packer. There is also a Python module, [paq2py](https://github.com/llerussell/paq2py), written by Lloyd Russell, for importing paq data.
