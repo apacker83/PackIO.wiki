@@ -12,10 +12,17 @@ When first run, PackIO will create the following directories in the directory th
 
 ## More details
 [Main Window](https://github.com/apacker83/PackIO/wiki/Main-Window)
+
 [Master Setup - Analog Input tab](https://github.com/apacker83/PackIO/wiki/Master-Setup---Analog-Input-tab)
+
 [Master Setup - Analog Output tab](https://github.com/apacker83/PackIO/wiki/Master-Setup---Analog-Output-tab)
+
 [Master Setup - Digital Output tab](https://github.com/apacker83/PackIO/wiki/Master-Setup---Digital-Output-tab)
+
 [Seal Test](https://github.com/apacker83/PackIO/wiki/Seal-Test)
+
 [PackEphys](https://github.com/apacker83/PackIO/wiki/PackEphys)
+
 [Episodic](https://github.com/apacker83/PackIO/wiki/Episodic-window)
+
 [How to view or import data created by PackIO](https://github.com/apacker83/PackIO/wiki/How-to-view-or-import-data-created-by-PackIO)
