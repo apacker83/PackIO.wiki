@@ -11,7 +11,7 @@ When first run, PackIO will create the following directories in the directory th
  * Seal: configurations for Seal Test should be stored here (see below)
 
 See:
-[Main Window](https://github.com/apacker83/PackIO/wiki/MainWindow)
+[Main Window](https://github.com/apacker83/PackIO/wiki/Main-Window)
 
 [Master Setup - Analog Input tab](https://github.com/apacker83/PackIO/wiki/Master-Setup---Analog-Input-tab)
 Master Setup - Analog Output tab
