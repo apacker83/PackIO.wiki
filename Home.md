@@ -1,5 +1,5 @@
 ## Installation
-This software requires a LabVIEW runtime engine ([32-bit](http://www.ni.com/download/labview-run-time-engine-2014/4887/en/) or [64-bit](http://www.ni.com/download/labview-run-time-engine-2014/4889/en/)) and [DAQmx](http://www.ni.com/dataacquisition/nidaqmx) drivers to run. Executables are available that were compiled for LabVIEW Runtime Engine 2013. Viewing and modifying the source code requires a full installation of LabVIEW.
+[PackIO](https://github.com/apacker83/PackIO) requires a LabVIEW runtime engine ([32-bit](http://www.ni.com/download/labview-run-time-engine-2014/4887/en/) or [64-bit](http://www.ni.com/download/labview-run-time-engine-2014/4889/en/)) and [DAQmx](http://www.ni.com/dataacquisition/nidaqmx) drivers to run. Executables are available that were compiled for LabVIEW Runtime Engine 2013. Viewing and modifying the source code requires a full installation of LabVIEW.
 
 ## Running PackIO
 When first run, PackIO will create the following directories in the directory the main program library is in if they do not already exist:
